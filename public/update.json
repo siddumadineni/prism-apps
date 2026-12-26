@@ -1,10 +1,10 @@
 ﻿{
-    "latestVersion":  "4.9.0",
-    "buildNumber":  68,
-    "downloadUrl":  "https://pub-3ccbcbc9a4c047eb8f027194eb5f2a3f.r2.dev/releases/Pop-Music-v4.9.0-68.apk",
+    "latestVersion":  "4.10.0",
+    "buildNumber":  69,
+    "downloadUrl":  "https://pub-3ccbcbc9a4c047eb8f027194eb5f2a3f.r2.dev/releases/Pop-Music-v4.10.0-69.apk",
     "releaseNotes":  [
-                         "Cast Sync Fixed"
+                         "Youtube Music Source Added"
                      ],
     "forceUpdate":  false,
-    "releaseDate":  "2026-10-22"
+    "releaseDate":  "2026-12-26"
 }
