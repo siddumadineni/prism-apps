@@ -1,10 +1,10 @@
 ﻿{
-    "latestVersion":  "4.10.2",
-    "buildNumber":  71,
-    "downloadUrl":  "https://pub-3ccbcbc9a4c047eb8f027194eb5f2a3f.r2.dev/releases/Pop-Music-v4.10.2-71.apk",
+    "latestVersion":  "4.11.0",
+    "buildNumber":  72,
+    "downloadUrl":  "https://pub-3ccbcbc9a4c047eb8f027194eb5f2a3f.r2.dev/releases/Pop-Music-v4.11.0-72.apk",
     "releaseNotes":  [
-                         "TV search and ui"
+                         "UI and etc"
                      ],
     "forceUpdate":  false,
-    "releaseDate":  "2026-12-26"
+    "releaseDate":  "2026-12-27"
 }
